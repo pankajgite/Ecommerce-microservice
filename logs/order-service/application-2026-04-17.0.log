@@ -1,0 +1,175 @@
+17-04-2026 20:35:48.733 [main] [-] INFO  order-service-c.c.e.o.OrderServiceApplication - Starting OrderServiceApplication using Java 22.0.2 with PID 31380 (C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce\order-service\target\classes started by shree in C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce)
+17-04-2026 20:35:48.737 [main] [-] INFO  order-service-c.c.e.o.OrderServiceApplication - The following 1 profile is active: "dev"
+17-04-2026 20:35:48.916 [main] [-] INFO  order-service-o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+17-04-2026 20:35:48.917 [main] [-] INFO  order-service-o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=order-service, profiles=[default], label=null, version=6a7ae5fb53de6afa1eb97e55aff62b939454add8, state=
+17-04-2026 20:35:48.917 [main] [-] INFO  order-service-o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+17-04-2026 20:35:48.917 [main] [-] INFO  order-service-o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=order-service, profiles=[dev], label=null, version=6a7ae5fb53de6afa1eb97e55aff62b939454add8, state=
+17-04-2026 20:35:53.063 [main] [-] INFO  order-service-o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+17-04-2026 20:35:53.671 [main] [-] INFO  order-service-o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 584 ms. Found 1 JPA repository interface.
+17-04-2026 20:35:55.271 [main] [-] INFO  order-service-o.s.cloud.context.scope.GenericScope - BeanFactory id=b7f75c9e-46ed-3d6d-9a2e-ebe89fb2fed0
+17-04-2026 20:35:56.801 [main] [-] WARN  order-service-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+17-04-2026 20:35:56.833 [main] [-] WARN  order-service-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+17-04-2026 20:35:58.321 [main] [-] INFO  order-service-o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9012 (http)
+17-04-2026 20:35:58.346 [main] [-] INFO  order-service-o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9012"]
+17-04-2026 20:35:58.353 [main] [-] INFO  order-service-o.a.catalina.core.StandardService - Starting service [Tomcat]
+17-04-2026 20:35:58.353 [main] [-] INFO  order-service-o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.30]
+17-04-2026 20:35:58.524 [main] [-] INFO  order-service-o.a.c.c.C.[.[localhost].[/orders] - Initializing Spring embedded WebApplicationContext
+17-04-2026 20:35:58.525 [main] [-] INFO  order-service-o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 9604 ms
+17-04-2026 20:36:01.743 [main] [-] INFO  order-service-o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+17-04-2026 20:36:02.088 [main] [-] INFO  order-service-org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.3.Final
+17-04-2026 20:36:02.269 [main] [-] INFO  order-service-o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+17-04-2026 20:36:03.103 [main] [-] INFO  order-service-o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+17-04-2026 20:36:03.168 [main] [-] INFO  order-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+17-04-2026 20:36:03.488 [main] [-] INFO  order-service-com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7fba30fe
+17-04-2026 20:36:03.491 [main] [-] INFO  order-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+17-04-2026 20:36:05.460 [main] [-] INFO  order-service-o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+17-04-2026 20:36:05.477 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - SQL Warning Code: 0, SQLState: 00000
+17-04-2026 20:36:05.478 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - relation "order_item" does not exist, skipping
+17-04-2026 20:36:05.478 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - SQL Warning Code: 0, SQLState: 00000
+17-04-2026 20:36:05.478 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - table "order_item" does not exist, skipping
+17-04-2026 20:36:05.478 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - SQL Warning Code: 0, SQLState: 00000
+17-04-2026 20:36:05.478 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - table "orders" does not exist, skipping
+17-04-2026 20:36:05.628 [main] [-] INFO  order-service-o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+17-04-2026 20:36:06.744 [main] [-] WARN  order-service-o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+17-04-2026 20:36:07.884 [main] [-] INFO  order-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 20:36:08.025 [main] [-] INFO  order-service-o.s.c.o.FeignClientFactoryBean - For 'inventory-service' URL not provided. Will try picking an instance via load-balancing.
+17-04-2026 20:36:12.413 [main] [-] INFO  order-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 20:36:12.444 [main] [-] INFO  order-service-o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+17-04-2026 20:36:12.497 [main] [-] WARN  order-service-o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+17-04-2026 20:36:12.529 [main] [-] INFO  order-service-o.s.b.a.e.web.EndpointLinksResolver - Exposing 25 endpoints beneath base path '/actuator'
+17-04-2026 20:36:12.635 [main] [-] INFO  order-service-o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+17-04-2026 20:36:12.669 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+17-04-2026 20:36:12.673 [main] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:36:12.682 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Disable delta property : false
+17-04-2026 20:36:12.683 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+17-04-2026 20:36:12.683 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+17-04-2026 20:36:12.683 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Application is null : false
+17-04-2026 20:36:12.683 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+17-04-2026 20:36:12.683 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Application version is -1: true
+17-04-2026 20:36:12.683 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+17-04-2026 20:36:12.853 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - The response status is 200
+17-04-2026 20:36:12.855 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+17-04-2026 20:36:12.856 [main] [-] INFO  order-service-c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+17-04-2026 20:36:12.857 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1776438372857 with initial instances count: 2
+17-04-2026 20:36:12.865 [main] [-] INFO  order-service-o.s.c.n.e.s.EurekaServiceRegistry - Registering application ORDER-SERVICE with eureka with status UP
+17-04-2026 20:36:12.865 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1776438372865, current=UP, previous=STARTING]
+17-04-2026 20:36:12.867 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/localhost:order-service:9012: registering service...
+17-04-2026 20:36:12.867 [main] [-] INFO  order-service-o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9012"]
+17-04-2026 20:36:12.887 [main] [-] INFO  order-service-o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9012 (http) with context path '/orders'
+17-04-2026 20:36:12.887 [main] [-] INFO  order-service-o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 9012
+17-04-2026 20:36:12.911 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/localhost:order-service:9012 - registration status: 204
+17-04-2026 20:36:13.904 [main] [-] INFO  order-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 20:36:13.937 [main] [-] INFO  order-service-c.c.e.o.OrderServiceApplication - Started OrderServiceApplication in 32.577 seconds (process running for 35.551)
+17-04-2026 20:41:12.693 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:46:12.696 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:51:12.706 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:56:12.715 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:01:12.726 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:06:12.737 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:11:12.743 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:16:12.752 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:21:12.765 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:26:12.769 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:31:12.777 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:36:12.792 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:41:12.803 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:46:12.821 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:51:12.832 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:56:12.858 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:01:12.864 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:06:12.872 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:07:18.254 [SpringApplicationShutdownHook] [-] INFO  order-service-o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application ORDER-SERVICE with eureka with status DOWN
+17-04-2026 22:07:18.256 [SpringApplicationShutdownHook] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1776443838256, current=DOWN, previous=UP]
+17-04-2026 22:07:18.259 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/localhost:order-service:9012: registering service...
+17-04-2026 22:07:18.288 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/localhost:order-service:9012 - registration status: 204
+17-04-2026 22:07:18.560 [SpringApplicationShutdownHook] [-] INFO  order-service-o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+17-04-2026 22:07:18.695 [SpringApplicationShutdownHook] [-] INFO  order-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+17-04-2026 22:07:18.734 [SpringApplicationShutdownHook] [-] INFO  order-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+17-04-2026 22:07:18.908 [SpringApplicationShutdownHook] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+17-04-2026 22:07:21.924 [SpringApplicationShutdownHook] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Unregistering ...
+17-04-2026 22:07:21.958 [SpringApplicationShutdownHook] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/localhost:order-service:9012 - deregister  status: 200
+17-04-2026 22:07:21.960 [SpringApplicationShutdownHook] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+17-04-2026 22:07:36.038 [main] [-] INFO  order-service-c.c.e.o.OrderServiceApplication - Starting OrderServiceApplication using Java 22.0.2 with PID 17396 (C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce\order-service\target\classes started by shree in C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce)
+17-04-2026 22:07:36.042 [main] [-] INFO  order-service-c.c.e.o.OrderServiceApplication - The following 1 profile is active: "dev"
+17-04-2026 22:07:36.116 [main] [-] INFO  order-service-o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+17-04-2026 22:07:36.116 [main] [-] INFO  order-service-o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=order-service, profiles=[default], label=null, version=6a7ae5fb53de6afa1eb97e55aff62b939454add8, state=
+17-04-2026 22:07:36.116 [main] [-] INFO  order-service-o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+17-04-2026 22:07:36.116 [main] [-] INFO  order-service-o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=order-service, profiles=[dev], label=null, version=6a7ae5fb53de6afa1eb97e55aff62b939454add8, state=
+17-04-2026 22:07:37.801 [main] [-] INFO  order-service-o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+17-04-2026 22:07:37.965 [main] [-] INFO  order-service-o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 154 ms. Found 1 JPA repository interface.
+17-04-2026 22:07:38.678 [main] [-] INFO  order-service-o.s.cloud.context.scope.GenericScope - BeanFactory id=b7f75c9e-46ed-3d6d-9a2e-ebe89fb2fed0
+17-04-2026 22:07:39.405 [main] [-] WARN  order-service-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+17-04-2026 22:07:39.414 [main] [-] WARN  order-service-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+17-04-2026 22:07:40.087 [main] [-] INFO  order-service-o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9012 (http)
+17-04-2026 22:07:40.112 [main] [-] INFO  order-service-o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9012"]
+17-04-2026 22:07:40.118 [main] [-] INFO  order-service-o.a.catalina.core.StandardService - Starting service [Tomcat]
+17-04-2026 22:07:40.118 [main] [-] INFO  order-service-o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.30]
+17-04-2026 22:07:40.260 [main] [-] INFO  order-service-o.a.c.c.C.[.[localhost].[/orders] - Initializing Spring embedded WebApplicationContext
+17-04-2026 22:07:40.261 [main] [-] INFO  order-service-o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4142 ms
+17-04-2026 22:07:41.606 [main] [-] INFO  order-service-o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+17-04-2026 22:07:41.758 [main] [-] INFO  order-service-org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.3.Final
+17-04-2026 22:07:41.816 [main] [-] INFO  order-service-o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+17-04-2026 22:07:42.488 [main] [-] INFO  order-service-o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+17-04-2026 22:07:42.534 [main] [-] INFO  order-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+17-04-2026 22:07:42.713 [main] [-] INFO  order-service-com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@60493524
+17-04-2026 22:07:42.716 [main] [-] INFO  order-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+17-04-2026 22:07:43.859 [main] [-] INFO  order-service-o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+17-04-2026 22:07:43.874 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - SQL Warning Code: 0, SQLState: 00000
+17-04-2026 22:07:43.874 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - relation "order_item" does not exist, skipping
+17-04-2026 22:07:43.875 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - SQL Warning Code: 0, SQLState: 00000
+17-04-2026 22:07:43.875 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - table "order_item" does not exist, skipping
+17-04-2026 22:07:43.876 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - SQL Warning Code: 0, SQLState: 00000
+17-04-2026 22:07:43.876 [main] [-] WARN  order-service-o.h.e.jdbc.spi.SqlExceptionHelper - table "orders" does not exist, skipping
+17-04-2026 22:07:43.992 [main] [-] INFO  order-service-o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+17-04-2026 22:07:45.047 [main] [-] WARN  order-service-o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+17-04-2026 22:07:46.340 [main] [-] INFO  order-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 22:07:46.430 [main] [-] INFO  order-service-o.s.c.o.FeignClientFactoryBean - For 'inventory-service' URL not provided. Will try picking an instance via load-balancing.
+17-04-2026 22:07:50.009 [main] [-] INFO  order-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 22:07:50.045 [main] [-] INFO  order-service-o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+17-04-2026 22:07:50.132 [main] [-] WARN  order-service-o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+17-04-2026 22:07:50.173 [main] [-] INFO  order-service-o.s.b.a.e.web.EndpointLinksResolver - Exposing 25 endpoints beneath base path '/actuator'
+17-04-2026 22:07:50.302 [main] [-] INFO  order-service-o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+17-04-2026 22:07:50.346 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+17-04-2026 22:07:50.350 [main] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:07:50.362 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Disable delta property : false
+17-04-2026 22:07:50.362 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+17-04-2026 22:07:50.362 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+17-04-2026 22:07:50.362 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Application is null : false
+17-04-2026 22:07:50.362 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+17-04-2026 22:07:50.362 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Application version is -1: true
+17-04-2026 22:07:50.362 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+17-04-2026 22:07:50.615 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - The response status is 200
+17-04-2026 22:07:50.624 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+17-04-2026 22:07:50.625 [main] [-] INFO  order-service-c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+17-04-2026 22:07:50.627 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1776443870627 with initial instances count: 3
+17-04-2026 22:07:50.636 [main] [-] INFO  order-service-o.s.c.n.e.s.EurekaServiceRegistry - Registering application ORDER-SERVICE with eureka with status UP
+17-04-2026 22:07:50.637 [main] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1776443870636, current=UP, previous=STARTING]
+17-04-2026 22:07:50.639 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/localhost:order-service:9012: registering service...
+17-04-2026 22:07:50.639 [main] [-] INFO  order-service-o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9012"]
+17-04-2026 22:07:50.671 [main] [-] INFO  order-service-o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9012 (http) with context path '/orders'
+17-04-2026 22:07:50.673 [main] [-] INFO  order-service-o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 9012
+17-04-2026 22:07:50.694 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  order-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_ORDER-SERVICE/localhost:order-service:9012 - registration status: 204
+17-04-2026 22:07:51.700 [main] [-] INFO  order-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 22:07:51.749 [main] [-] INFO  order-service-c.c.e.o.OrderServiceApplication - Started OrderServiceApplication in 21.333 seconds (process running for 22.042)
+17-04-2026 22:12:50.375 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:14:21.662 [http-nio-9012-exec-1] [-] INFO  order-service-o.a.c.c.C.[.[localhost].[/orders] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+17-04-2026 22:14:21.663 [http-nio-9012-exec-1] [-] INFO  order-service-o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+17-04-2026 22:14:21.682 [http-nio-9012-exec-1] [-] INFO  order-service-o.s.web.servlet.DispatcherServlet - Completed initialization in 18 ms
+17-04-2026 22:14:21.898 [http-nio-9012-exec-1] [69e263657600b06012a5d4d0a15c61a4-12a5d4d0a15c61a4] INFO  order-service-c.c.e.o.service.OrdersService - Calling the createOrder method
+17-04-2026 22:17:50.384 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:22:50.393 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:27:50.406 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:32:50.416 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:44:51.288 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:45:14.215 [HikariPool-1 housekeeper] [-] WARN  order-service-com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m30s862ms261µs200ns).
+17-04-2026 22:49:51.294 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:17:45.230 [HikariPool-1 housekeeper] [-] WARN  order-service-com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=23m30s848ms548µs700ns).
+17-04-2026 23:17:52.145 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:22:52.150 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:27:52.164 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:32:52.170 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:37:52.186 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:42:52.193 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:47:52.200 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:52:52.206 [AsyncResolver-bootstrap-executor-%d] [-] INFO  order-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:59:29.973 [HikariPool-1 housekeeper] [-] WARN  order-service-com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m44s115ms805µs400ns).

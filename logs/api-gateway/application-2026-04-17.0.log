@@ -1,0 +1,149 @@
+17-04-2026 20:36:22.103 [background-preinit] [-] INFO  api-gateway-o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+17-04-2026 20:36:22.260 [main] [-] INFO  api-gateway-c.c.e.a.ApiGatewayApplication - Starting ApiGatewayApplication using Java 22.0.2 with PID 11528 (C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce\api-gateway\target\classes started by shree in C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce)
+17-04-2026 20:36:22.260 [main] [-] INFO  api-gateway-c.c.e.a.ApiGatewayApplication - No active profile set, falling back to 1 default profile: "default"
+17-04-2026 20:36:22.340 [main] [-] INFO  api-gateway-o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+17-04-2026 20:36:22.341 [main] [-] INFO  api-gateway-o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=api-gateway, profiles=[default], label=null, version=6a7ae5fb53de6afa1eb97e55aff62b939454add8, state=
+17-04-2026 20:36:24.456 [main] [-] INFO  api-gateway-o.s.cloud.context.scope.GenericScope - BeanFactory id=030fb0dc-9e96-3e8c-9b63-65df927e4bbb
+17-04-2026 20:36:24.641 [main] [-] WARN  api-gateway-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+17-04-2026 20:36:24.645 [main] [-] WARN  api-gateway-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+17-04-2026 20:36:24.649 [main] [-] WARN  api-gateway-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+17-04-2026 20:36:24.654 [main] [-] WARN  api-gateway-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+17-04-2026 20:36:24.657 [main] [-] WARN  api-gateway-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+17-04-2026 20:36:26.766 [main] [-] INFO  api-gateway-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 20:36:27.163 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [After]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Before]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Between]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Cookie]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Header]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Host]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Method]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Path]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Query]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [ReadBody]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [RemoteAddr]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Weight]
+17-04-2026 20:36:27.164 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+17-04-2026 20:36:28.454 [main] [-] INFO  api-gateway-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 20:36:29.500 [main] [-] INFO  api-gateway-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 20:36:29.679 [main] [-] INFO  api-gateway-o.s.b.a.e.web.EndpointLinksResolver - Exposing 17 endpoints beneath base path '/actuator'
+17-04-2026 20:36:30.099 [main] [-] INFO  api-gateway-o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+17-04-2026 20:36:30.149 [main] [-] WARN  api-gateway-o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+17-04-2026 20:36:30.254 [main] [-] INFO  api-gateway-o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+17-04-2026 20:36:30.278 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+17-04-2026 20:36:30.284 [main] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:36:30.294 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Disable delta property : false
+17-04-2026 20:36:30.294 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+17-04-2026 20:36:30.294 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+17-04-2026 20:36:30.294 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Application is null : false
+17-04-2026 20:36:30.294 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+17-04-2026 20:36:30.294 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Application version is -1: true
+17-04-2026 20:36:30.294 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+17-04-2026 20:36:30.904 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - The response status is 200
+17-04-2026 20:36:30.909 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+17-04-2026 20:36:30.912 [main] [-] INFO  api-gateway-c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+17-04-2026 20:36:30.915 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1776438390914 with initial instances count: 3
+17-04-2026 20:36:30.923 [main] [-] INFO  api-gateway-o.s.c.n.e.s.EurekaServiceRegistry - Registering application API-GATEWAY with eureka with status UP
+17-04-2026 20:36:30.925 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1776438390925, current=UP, previous=STARTING]
+17-04-2026 20:36:30.930 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - DiscoveryClient_API-GATEWAY/localhost:api-gateway: registering service...
+17-04-2026 20:36:31.038 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - DiscoveryClient_API-GATEWAY/localhost:api-gateway - registration status: 204
+17-04-2026 20:36:31.232 [main] [-] INFO  api-gateway-o.s.b.w.e.netty.NettyWebServer - Netty started on port 8080 (http)
+17-04-2026 20:36:31.234 [main] [-] INFO  api-gateway-o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8080
+17-04-2026 20:36:32.261 [main] [-] INFO  api-gateway-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 20:36:33.273 [main] [-] INFO  api-gateway-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 20:36:33.301 [main] [-] INFO  api-gateway-c.c.e.a.ApiGatewayApplication - Started ApiGatewayApplication in 14.916 seconds (process running for 15.724)
+17-04-2026 20:41:30.307 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:46:30.314 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:51:30.327 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:56:30.336 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:01:30.347 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:06:30.362 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:11:30.369 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:16:30.375 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:21:30.382 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:26:30.391 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:31:30.396 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:36:30.408 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:41:30.431 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:46:30.442 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:51:30.470 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:56:30.497 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:01:30.514 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:06:30.530 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:07:56.361 [SpringApplicationShutdownHook] [-] INFO  api-gateway-o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application API-GATEWAY with eureka with status DOWN
+17-04-2026 22:07:56.363 [SpringApplicationShutdownHook] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1776443876363, current=DOWN, previous=UP]
+17-04-2026 22:07:56.365 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - DiscoveryClient_API-GATEWAY/localhost:api-gateway: registering service...
+17-04-2026 22:07:56.402 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - DiscoveryClient_API-GATEWAY/localhost:api-gateway - registration status: 204
+17-04-2026 22:07:59.619 [SpringApplicationShutdownHook] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+17-04-2026 22:08:02.635 [SpringApplicationShutdownHook] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Unregistering ...
+17-04-2026 22:08:02.648 [SpringApplicationShutdownHook] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - DiscoveryClient_API-GATEWAY/localhost:api-gateway - deregister  status: 200
+17-04-2026 22:08:02.650 [SpringApplicationShutdownHook] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+17-04-2026 22:08:14.648 [background-preinit] [-] INFO  api-gateway-o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+17-04-2026 22:08:15.108 [main] [-] INFO  api-gateway-c.c.e.a.ApiGatewayApplication - Starting ApiGatewayApplication using Java 22.0.2 with PID 32732 (C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce\api-gateway\target\classes started by shree in C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce)
+17-04-2026 22:08:15.113 [main] [-] INFO  api-gateway-c.c.e.a.ApiGatewayApplication - No active profile set, falling back to 1 default profile: "default"
+17-04-2026 22:08:15.254 [main] [-] INFO  api-gateway-o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+17-04-2026 22:08:15.261 [main] [-] INFO  api-gateway-o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=api-gateway, profiles=[default], label=null, version=6a7ae5fb53de6afa1eb97e55aff62b939454add8, state=
+17-04-2026 22:08:18.850 [main] [-] INFO  api-gateway-o.s.cloud.context.scope.GenericScope - BeanFactory id=030fb0dc-9e96-3e8c-9b63-65df927e4bbb
+17-04-2026 22:08:19.060 [main] [-] WARN  api-gateway-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+17-04-2026 22:08:19.069 [main] [-] WARN  api-gateway-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+17-04-2026 22:08:19.073 [main] [-] WARN  api-gateway-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+17-04-2026 22:08:19.078 [main] [-] WARN  api-gateway-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+17-04-2026 22:08:19.083 [main] [-] WARN  api-gateway-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+17-04-2026 22:08:21.775 [main] [-] INFO  api-gateway-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 22:08:22.763 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [After]
+17-04-2026 22:08:22.766 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Before]
+17-04-2026 22:08:22.777 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Between]
+17-04-2026 22:08:22.779 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Cookie]
+17-04-2026 22:08:22.781 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Header]
+17-04-2026 22:08:22.781 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Host]
+17-04-2026 22:08:22.781 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Method]
+17-04-2026 22:08:22.781 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Path]
+17-04-2026 22:08:22.781 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Query]
+17-04-2026 22:08:22.781 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [ReadBody]
+17-04-2026 22:08:22.782 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [RemoteAddr]
+17-04-2026 22:08:22.782 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+17-04-2026 22:08:22.782 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Weight]
+17-04-2026 22:08:22.782 [main] [-] INFO  api-gateway-o.s.c.g.r.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+17-04-2026 22:08:24.293 [main] [-] INFO  api-gateway-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 22:08:25.365 [main] [-] INFO  api-gateway-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 22:08:25.635 [main] [-] INFO  api-gateway-o.s.b.a.e.web.EndpointLinksResolver - Exposing 17 endpoints beneath base path '/actuator'
+17-04-2026 22:08:26.504 [main] [-] INFO  api-gateway-o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+17-04-2026 22:08:26.567 [main] [-] WARN  api-gateway-o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+17-04-2026 22:08:26.764 [main] [-] INFO  api-gateway-o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+17-04-2026 22:08:26.891 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+17-04-2026 22:08:26.930 [main] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:08:26.988 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Disable delta property : false
+17-04-2026 22:08:26.989 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+17-04-2026 22:08:26.989 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+17-04-2026 22:08:26.989 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Application is null : false
+17-04-2026 22:08:27.003 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+17-04-2026 22:08:27.014 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Application version is -1: true
+17-04-2026 22:08:27.015 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+17-04-2026 22:08:27.961 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - The response status is 200
+17-04-2026 22:08:27.970 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+17-04-2026 22:08:27.982 [main] [-] INFO  api-gateway-c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+17-04-2026 22:08:27.986 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1776443907985 with initial instances count: 3
+17-04-2026 22:08:27.997 [main] [-] INFO  api-gateway-o.s.c.n.e.s.EurekaServiceRegistry - Registering application API-GATEWAY with eureka with status UP
+17-04-2026 22:08:28.009 [main] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1776443908007, current=UP, previous=STARTING]
+17-04-2026 22:08:28.015 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - DiscoveryClient_API-GATEWAY/localhost:api-gateway: registering service...
+17-04-2026 22:08:28.097 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  api-gateway-c.netflix.discovery.DiscoveryClient - DiscoveryClient_API-GATEWAY/localhost:api-gateway - registration status: 204
+17-04-2026 22:08:28.393 [main] [-] INFO  api-gateway-o.s.b.w.e.netty.NettyWebServer - Netty started on port 8080 (http)
+17-04-2026 22:08:28.397 [main] [-] INFO  api-gateway-o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8080
+17-04-2026 22:08:29.428 [main] [-] INFO  api-gateway-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 22:08:30.455 [main] [-] INFO  api-gateway-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 22:08:30.504 [main] [-] INFO  api-gateway-c.c.e.a.ApiGatewayApplication - Started ApiGatewayApplication in 19.958 seconds (process running for 20.573)
+17-04-2026 22:13:27.032 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:18:27.043 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:23:27.052 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:28:27.067 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:33:27.074 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:45:27.946 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:50:27.952 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:18:28.812 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:23:28.822 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:28:28.838 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:33:28.848 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:38:28.861 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:43:28.888 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:48:28.905 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:53:28.915 [AsyncResolver-bootstrap-executor-%d] [-] INFO  api-gateway-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration

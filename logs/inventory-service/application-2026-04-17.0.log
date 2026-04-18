@@ -1,0 +1,164 @@
+17-04-2026 20:35:45.464 [main] [-] INFO  inventory-service-c.c.e.i.InventoryServiceApplication - Starting InventoryServiceApplication using Java 22.0.2 with PID 29468 (C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce\inventory-service\target\classes started by shree in C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce)
+17-04-2026 20:35:45.472 [main] [-] INFO  inventory-service-c.c.e.i.InventoryServiceApplication - No active profile set, falling back to 1 default profile: "default"
+17-04-2026 20:35:45.667 [main] [-] INFO  inventory-service-o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+17-04-2026 20:35:45.668 [main] [-] INFO  inventory-service-o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=inventory-service, profiles=[default], label=null, version=6a7ae5fb53de6afa1eb97e55aff62b939454add8, state=
+17-04-2026 20:35:49.589 [main] [-] INFO  inventory-service-o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+17-04-2026 20:35:50.113 [main] [-] INFO  inventory-service-o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 503 ms. Found 1 JPA repository interface.
+17-04-2026 20:35:51.425 [main] [-] INFO  inventory-service-o.s.cloud.context.scope.GenericScope - BeanFactory id=a277a5a6-1046-3084-9ddf-e4e1abde76e3
+17-04-2026 20:35:52.251 [main] [-] WARN  inventory-service-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+17-04-2026 20:35:52.263 [main] [-] WARN  inventory-service-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+17-04-2026 20:35:54.152 [main] [-] INFO  inventory-service-o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9011 (http)
+17-04-2026 20:35:54.222 [main] [-] INFO  inventory-service-o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9011"]
+17-04-2026 20:35:54.231 [main] [-] INFO  inventory-service-o.a.catalina.core.StandardService - Starting service [Tomcat]
+17-04-2026 20:35:54.232 [main] [-] INFO  inventory-service-o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.30]
+17-04-2026 20:35:54.634 [main] [-] INFO  inventory-service-o.a.c.c.C.[.[localhost].[/inventory] - Initializing Spring embedded WebApplicationContext
+17-04-2026 20:35:54.636 [main] [-] INFO  inventory-service-o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 8964 ms
+17-04-2026 20:35:57.526 [main] [-] INFO  inventory-service-o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+17-04-2026 20:35:57.899 [main] [-] INFO  inventory-service-org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.3.Final
+17-04-2026 20:35:58.096 [main] [-] INFO  inventory-service-o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+17-04-2026 20:35:58.957 [main] [-] INFO  inventory-service-o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+17-04-2026 20:35:59.099 [main] [-] INFO  inventory-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+17-04-2026 20:35:59.449 [main] [-] INFO  inventory-service-com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@344769b9
+17-04-2026 20:35:59.452 [main] [-] INFO  inventory-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+17-04-2026 20:36:02.883 [main] [-] INFO  inventory-service-o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+17-04-2026 20:36:02.924 [main] [-] WARN  inventory-service-o.h.e.jdbc.spi.SqlExceptionHelper - SQL Warning Code: 0, SQLState: 00000
+17-04-2026 20:36:02.925 [main] [-] WARN  inventory-service-o.h.e.jdbc.spi.SqlExceptionHelper - table "products" does not exist, skipping
+17-04-2026 20:36:03.173 [main] [-] INFO  inventory-service-o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+17-04-2026 20:36:05.591 [main] [-] INFO  inventory-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 20:36:05.908 [main] [-] WARN  inventory-service-o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+17-04-2026 20:36:07.571 [main] [-] INFO  inventory-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 20:36:07.616 [main] [-] INFO  inventory-service-o.s.c.o.FeignClientFactoryBean - For 'order-service' URL not provided. Will try picking an instance via load-balancing.
+17-04-2026 20:36:09.784 [main] [-] INFO  inventory-service-o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+17-04-2026 20:36:09.936 [main] [-] WARN  inventory-service-o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+17-04-2026 20:36:09.990 [main] [-] INFO  inventory-service-o.s.b.a.e.web.EndpointLinksResolver - Exposing 17 endpoints beneath base path '/actuator'
+17-04-2026 20:36:10.164 [main] [-] INFO  inventory-service-o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+17-04-2026 20:36:10.203 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+17-04-2026 20:36:10.208 [main] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:36:10.225 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Disable delta property : false
+17-04-2026 20:36:10.225 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+17-04-2026 20:36:10.225 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+17-04-2026 20:36:10.225 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Application is null : false
+17-04-2026 20:36:10.226 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+17-04-2026 20:36:10.226 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Application version is -1: true
+17-04-2026 20:36:10.226 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+17-04-2026 20:36:10.692 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - The response status is 200
+17-04-2026 20:36:10.704 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+17-04-2026 20:36:10.708 [main] [-] INFO  inventory-service-c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+17-04-2026 20:36:10.711 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1776438370710 with initial instances count: 2
+17-04-2026 20:36:10.730 [main] [-] INFO  inventory-service-o.s.c.n.e.s.EurekaServiceRegistry - Registering application INVENTORY-SERVICE with eureka with status UP
+17-04-2026 20:36:10.732 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1776438370732, current=UP, previous=STARTING]
+17-04-2026 20:36:10.734 [main] [-] INFO  inventory-service-o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9011"]
+17-04-2026 20:36:10.738 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_INVENTORY-SERVICE/localhost:inventory-service:9011: registering service...
+17-04-2026 20:36:10.811 [main] [-] INFO  inventory-service-o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9011 (http) with context path '/inventory'
+17-04-2026 20:36:10.813 [main] [-] INFO  inventory-service-o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 9011
+17-04-2026 20:36:10.859 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_INVENTORY-SERVICE/localhost:inventory-service:9011 - registration status: 204
+17-04-2026 20:36:11.864 [main] [-] INFO  inventory-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 20:36:11.899 [main] [-] INFO  inventory-service-c.c.e.i.InventoryServiceApplication - Started InventoryServiceApplication in 33.071 seconds (process running for 37.616)
+17-04-2026 20:41:10.241 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:46:10.257 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:51:10.269 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 20:56:10.278 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:01:10.284 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:06:10.293 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:11:10.299 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:16:10.305 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:21:10.309 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:26:10.322 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:31:10.332 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:36:10.334 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:41:10.341 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:46:10.356 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:51:10.370 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 21:56:10.378 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:01:10.388 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:06:10.394 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:06:35.613 [SpringApplicationShutdownHook] [-] INFO  inventory-service-o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application INVENTORY-SERVICE with eureka with status DOWN
+17-04-2026 22:06:35.614 [SpringApplicationShutdownHook] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1776443795614, current=DOWN, previous=UP]
+17-04-2026 22:06:35.616 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_INVENTORY-SERVICE/localhost:inventory-service:9011: registering service...
+17-04-2026 22:06:35.683 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_INVENTORY-SERVICE/localhost:inventory-service:9011 - registration status: 204
+17-04-2026 22:06:35.770 [SpringApplicationShutdownHook] [-] INFO  inventory-service-o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+17-04-2026 22:06:35.833 [SpringApplicationShutdownHook] [-] INFO  inventory-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+17-04-2026 22:06:35.858 [SpringApplicationShutdownHook] [-] INFO  inventory-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+17-04-2026 22:06:36.349 [SpringApplicationShutdownHook] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+17-04-2026 22:06:39.352 [SpringApplicationShutdownHook] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Unregistering ...
+17-04-2026 22:06:39.389 [SpringApplicationShutdownHook] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_INVENTORY-SERVICE/localhost:inventory-service:9011 - deregister  status: 200
+17-04-2026 22:06:39.390 [SpringApplicationShutdownHook] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+17-04-2026 22:07:05.217 [main] [-] INFO  inventory-service-c.c.e.i.InventoryServiceApplication - Starting InventoryServiceApplication using Java 22.0.2 with PID 11536 (C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce\inventory-service\target\classes started by shree in C:\Users\shree\Downloads\e_Commerce_57fbcb1148\eCommerce)
+17-04-2026 22:07:05.222 [main] [-] INFO  inventory-service-c.c.e.i.InventoryServiceApplication - No active profile set, falling back to 1 default profile: "default"
+17-04-2026 22:07:05.302 [main] [-] INFO  inventory-service-o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+17-04-2026 22:07:05.303 [main] [-] INFO  inventory-service-o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=inventory-service, profiles=[default], label=null, version=6a7ae5fb53de6afa1eb97e55aff62b939454add8, state=
+17-04-2026 22:07:07.351 [main] [-] INFO  inventory-service-o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+17-04-2026 22:07:07.558 [main] [-] INFO  inventory-service-o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 197 ms. Found 1 JPA repository interface.
+17-04-2026 22:07:08.214 [main] [-] INFO  inventory-service-o.s.cloud.context.scope.GenericScope - BeanFactory id=a277a5a6-1046-3084-9ddf-e4e1abde76e3
+17-04-2026 22:07:08.808 [main] [-] WARN  inventory-service-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+17-04-2026 22:07:08.819 [main] [-] WARN  inventory-service-o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+17-04-2026 22:07:09.296 [main] [-] INFO  inventory-service-o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9011 (http)
+17-04-2026 22:07:09.316 [main] [-] INFO  inventory-service-o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9011"]
+17-04-2026 22:07:09.319 [main] [-] INFO  inventory-service-o.a.catalina.core.StandardService - Starting service [Tomcat]
+17-04-2026 22:07:09.319 [main] [-] INFO  inventory-service-o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.30]
+17-04-2026 22:07:09.395 [main] [-] INFO  inventory-service-o.a.c.c.C.[.[localhost].[/inventory] - Initializing Spring embedded WebApplicationContext
+17-04-2026 22:07:09.395 [main] [-] INFO  inventory-service-o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4088 ms
+17-04-2026 22:07:10.466 [main] [-] INFO  inventory-service-o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+17-04-2026 22:07:10.557 [main] [-] INFO  inventory-service-org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.3.Final
+17-04-2026 22:07:10.619 [main] [-] INFO  inventory-service-o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+17-04-2026 22:07:11.075 [main] [-] INFO  inventory-service-o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+17-04-2026 22:07:11.105 [main] [-] INFO  inventory-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+17-04-2026 22:07:11.239 [main] [-] INFO  inventory-service-com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4d529bc0
+17-04-2026 22:07:11.241 [main] [-] INFO  inventory-service-com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+17-04-2026 22:07:12.239 [main] [-] INFO  inventory-service-o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+17-04-2026 22:07:12.264 [main] [-] WARN  inventory-service-o.h.e.jdbc.spi.SqlExceptionHelper - SQL Warning Code: 0, SQLState: 00000
+17-04-2026 22:07:12.265 [main] [-] WARN  inventory-service-o.h.e.jdbc.spi.SqlExceptionHelper - table "products" does not exist, skipping
+17-04-2026 22:07:12.374 [main] [-] INFO  inventory-service-o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+17-04-2026 22:07:13.860 [main] [-] INFO  inventory-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 22:07:14.074 [main] [-] WARN  inventory-service-o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+17-04-2026 22:07:15.164 [main] [-] INFO  inventory-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 22:07:15.242 [main] [-] INFO  inventory-service-o.s.c.o.FeignClientFactoryBean - For 'order-service' URL not provided. Will try picking an instance via load-balancing.
+17-04-2026 22:07:16.544 [main] [-] INFO  inventory-service-o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+17-04-2026 22:07:16.634 [main] [-] WARN  inventory-service-o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+17-04-2026 22:07:16.716 [main] [-] INFO  inventory-service-o.s.b.a.e.web.EndpointLinksResolver - Exposing 17 endpoints beneath base path '/actuator'
+17-04-2026 22:07:16.813 [main] [-] INFO  inventory-service-o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+17-04-2026 22:07:16.842 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+17-04-2026 22:07:16.846 [main] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:07:16.855 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Disable delta property : false
+17-04-2026 22:07:16.855 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+17-04-2026 22:07:16.855 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+17-04-2026 22:07:16.855 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Application is null : false
+17-04-2026 22:07:16.856 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+17-04-2026 22:07:16.856 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Application version is -1: true
+17-04-2026 22:07:16.856 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+17-04-2026 22:07:17.099 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - The response status is 200
+17-04-2026 22:07:17.101 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+17-04-2026 22:07:17.104 [main] [-] INFO  inventory-service-c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+17-04-2026 22:07:17.105 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1776443837105 with initial instances count: 3
+17-04-2026 22:07:17.114 [main] [-] INFO  inventory-service-o.s.c.n.e.s.EurekaServiceRegistry - Registering application INVENTORY-SERVICE with eureka with status UP
+17-04-2026 22:07:17.115 [main] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1776443837115, current=UP, previous=STARTING]
+17-04-2026 22:07:17.117 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_INVENTORY-SERVICE/localhost:inventory-service:9011: registering service...
+17-04-2026 22:07:17.119 [main] [-] INFO  inventory-service-o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9011"]
+17-04-2026 22:07:17.166 [main] [-] INFO  inventory-service-o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9011 (http) with context path '/inventory'
+17-04-2026 22:07:17.168 [main] [-] INFO  inventory-service-o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 9011
+17-04-2026 22:07:17.186 [DiscoveryClient-InstanceInfoReplicator-%d] [-] INFO  inventory-service-c.netflix.discovery.DiscoveryClient - DiscoveryClient_INVENTORY-SERVICE/localhost:inventory-service:9011 - registration status: 204
+17-04-2026 22:07:18.191 [main] [-] INFO  inventory-service-o.s.cloud.commons.util.InetUtils - Cannot determine local hostname
+17-04-2026 22:07:18.213 [main] [-] INFO  inventory-service-c.c.e.i.InventoryServiceApplication - Started InventoryServiceApplication in 17.772 seconds (process running for 20.403)
+17-04-2026 22:12:16.863 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:14:22.446 [http-nio-9011-exec-4] [-] INFO  inventory-service-o.a.c.c.C.[.[localhost].[/inventory] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+17-04-2026 22:14:22.448 [http-nio-9011-exec-4] [-] INFO  inventory-service-o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+17-04-2026 22:14:22.468 [http-nio-9011-exec-4] [-] INFO  inventory-service-o.s.web.servlet.DispatcherServlet - Completed initialization in 18 ms
+17-04-2026 22:14:22.659 [http-nio-9011-exec-4] [69e263657600b06012a5d4d0a15c61a4-c1c02349bde7eb93] INFO  inventory-service-c.c.e.i.service.ProductService - Reducing the stocks
+17-04-2026 22:17:16.869 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:22:16.875 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:27:16.880 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:32:16.892 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:37:16.895 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:45:12.802 [HikariPool-1 housekeeper] [-] WARN  inventory-service-com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m30s866ms318µs).
+17-04-2026 22:49:17.755 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 22:54:17.772 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:17:44.069 [HikariPool-1 housekeeper] [-] WARN  inventory-service-com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=23m31s138ms4µs600ns).
+17-04-2026 23:22:18.617 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:27:18.632 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:32:18.639 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:37:18.654 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:42:18.663 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:47:18.667 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:52:18.677 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+17-04-2026 23:59:28.773 [HikariPool-1 housekeeper] [-] WARN  inventory-service-com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m44s111ms707µs).
+17-04-2026 23:59:32.798 [AsyncResolver-bootstrap-executor-%d] [-] INFO  inventory-service-c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
