@@ -14,8 +14,8 @@ An API Gateway acts as the single entry point for all client requests in a micro
 graph TD
     Client --> API_Gateway[API Gateway]
     
-    API_Gateway -->|Predicate Match (e.g., /orders/**)| OrderService[Order Service]
-    API_Gateway -->|Predicate Match (e.g., /inventory/**)| InventoryService[Inventory Service]
+    API_Gateway -->|"Predicate Match (e.g., /orders/**)"| OrderService[Order Service]
+    API_Gateway -->|"Predicate Match (e.g., /inventory/**)"| InventoryService[Inventory Service]
 ```
 
 ## How it Works
