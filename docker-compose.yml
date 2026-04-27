@@ -1,0 +1,87 @@
+version: "3.8"
+
+services:
+  zipkin:
+    image: openzipkin/zipkin:latest
+    container_name: zipkin
+    ports:
+      - "9411:9411"
+    networks:
+      - ecommerce-network
+
+  order-db:
+    image: postgres
+    container_name: order-db
+    environment:
+      - POSTGRES_DB=order-db
+      - POSTGRES_USER=user
+      - POSTGRES_PASSWORD=password
+    networks:
+      - ecommerce-network
+    volumes:
+      - order-db-data:/var/lib/postgresql/data
+
+  inventory-db:
+    image: postgres
+    container_name: inventory-db
+    environment:
+      - POSTGRES_DB=inventorydb
+      - POSTGRES_USER=user
+      - POSTGRES_PASSWORD=password
+    networks:
+      - ecommerce-network
+    volumes:
+      - inventory-db-data:/var/lib/postgresql/data
+
+  discovery-service:
+    image: unknownbyte/discovery-service
+    container_name: discovery-service
+    networks:
+      - ecommerce-network
+
+  config-server:
+    image: unknownbyte/config-server
+    container_name: config-server
+    networks:
+      ecommerce-network
+    depends_on:
+      - discovery-service
+
+  inventory-service:
+    image: unknownbyte/inventory-server
+    container_name: inventory-server
+    networks:
+      ecommerce-network
+    depends_on:
+      - config-server
+      - zipkin
+      - inventory-db
+
+  order-service:
+    image: unknownbyte/order-server
+    container_name: order-server
+    networks:
+      ecommerce-network
+    depends_on:
+      - config-server
+      - zipkin
+      - order-db
+
+  api-gateway:
+    image: unknownbyte/api-gateway
+    container_name: api-gateway
+    networks:
+      ecommerce-network
+    depends_on:
+      - order-service
+      - inventory-service
+    ports:
+      - "8080:8080"
+
+volumes:
+  order-db-data:
+  inventory-db-data:
+
+networks:
+  ecommerce-network:
+
